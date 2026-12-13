@@ -117,6 +117,9 @@ function SelThongTin(indMenu) {
             case 102:
               myImg.src='images/ThuNgoHT2023.jpg';
               break;
+            case 27:
+              myImg.src='images/HDCN2026.jpg';
+              break;
             case 26:
               myImg.src='images/DuXuanParis.jpg';
               break;
